@@ -1,2 +1,7 @@
-# flight-booking-system
-An interactive Java command-line tool for airline bookings, enabling users to input travel dates, select flight classes, and customize their trip with add-on facilities
+# Flight Booking System
+This is a simple Java-based command-line application for airline bookings.
+
+## Features
+- Select travel destination and date.
+- Manage passenger counts (Adults, Children, Infants).
+- Calculate total ticket price.
